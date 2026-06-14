@@ -1,0 +1,3115 @@
+{
+  "users": [
+    {
+      "id": "user-default",
+      "username": "John Doe",
+      "email": "demo@spending.ai",
+      "passwordHash": "a80b372b2706fed864f24915d436976b.593da1e472cd010f49c6e3d631cac3eeea14a40692f6a8fb9ed390238c3ce8f52243723a62256dd4d3cbfee9754367646e88771b803807f27f621f6bf987d1fa",
+      "isAdmin": true
+    },
+    {
+      "id": "user-e2e61d1ace4af98d",
+      "username": "Ashvek Padwal",
+      "email": "ashwekpadwal123@gmail.com",
+      "passwordHash": "d954c2dadde5bcd420af2f4cd1e2d597.984a515604ee7f802ebacc50786d1c91e24234a26db8ecfc6c85a38704b47ff2cccbefc58e50bc00bfd6f818a4efee1592e88f145888a116d41ac6354eaf0cd0",
+      "isAdmin": false
+    }
+  ],
+  "transactions": [
+    {
+      "date": "2026-06-14",
+      "merchant": "d",
+      "amount": 322,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "Logged manually in UI center",
+      "id": "tx-c2a57b3dcbfdf7d7",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Blinkit quick delivery groceries",
+      "amount": 1250,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "2026-06-12,Blinkit quick delivery groceries,1250.00,DEBIT",
+      "id": "tx-3e241e76769c1495",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Uber ride office travel",
+      "amount": 450,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "2026-06-12,Uber ride office travel,450.00,DEBIT",
+      "id": "tx-2df1152b92c1bd93",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Amazon Pay checkout (Late-Night Impulse)",
+      "amount": 4200,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-12,Amazon Pay checkout (Late-Night Impulse),4200.00,DEBIT",
+      "id": "tx-b63e3604fa699e6a",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Swiggy breakfast combo",
+      "amount": 390,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,Swiggy breakfast combo,390.00,DEBIT",
+      "id": "tx-a806c63b25f2bebf",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "ZOMATO FOOD MIDNIGHT ORDER (Late-Night)",
+      "amount": 890,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,ZOMATO FOOD MIDNIGHT ORDER (Late-Night),890.00,DEBIT",
+      "id": "tx-e751510de9304310",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-11,Unused Club Gym,2500.00,DEBIT",
+      "id": "tx-7292c0a199c98b35",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Spotify premium charge",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-11,Spotify premium charge,119.00,DEBIT",
+      "id": "tx-28b66c979af9795a",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-10",
+      "merchant": "Netflix card auto-pay",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-10,Netflix card auto-pay,649.00,DEBIT",
+      "id": "tx-8a62bd6ac398baeb",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP SMALL CAP GROWTH",
+      "amount": 1000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP SMALL CAP GROWTH,1000.00,DEBIT",
+      "id": "tx-f19a1e33dcaa90e3",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP NIPPON MICRO CAP",
+      "amount": 5000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP NIPPON MICRO CAP,5000.00,DEBIT",
+      "id": "tx-b5cd17a47c6c53ae",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-03",
+      "merchant": "RENT HDFC CORP OWNER",
+      "amount": 2000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "2026-06-03,RENT HDFC CORP OWNER,2000.00,DEBIT",
+      "id": "tx-5a788cb23cf67175",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-01",
+      "merchant": "TCS salary",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-01,TCS salary,120000.00,CREDIT",
+      "id": "tx-beb58c1938f82c80",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Blinkit quick delivery groceries",
+      "amount": 1250,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "2026-06-12,Blinkit quick delivery groceries,1250.00,DEBIT",
+      "id": "tx-178f64bb25b959dc",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Uber ride office travel",
+      "amount": 450,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "2026-06-12,Uber ride office travel,450.00,DEBIT",
+      "id": "tx-a20b5da7b50e535b",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Amazon Pay checkout (Late-Night Impulse)",
+      "amount": 4200,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-12,Amazon Pay checkout (Late-Night Impulse),4200.00,DEBIT",
+      "id": "tx-3bbf3d78a9e592d1",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Swiggy breakfast combo",
+      "amount": 390,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,Swiggy breakfast combo,390.00,DEBIT",
+      "id": "tx-e4af937f15df2056",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "ZOMATO FOOD MIDNIGHT ORDER (Late-Night)",
+      "amount": 890,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,ZOMATO FOOD MIDNIGHT ORDER (Late-Night),890.00,DEBIT",
+      "id": "tx-a0eafe8a614d38cd",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-11,Unused Club Gym,2500.00,DEBIT",
+      "id": "tx-e0d7db60ab1ddfe0",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Spotify premium charge",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-11,Spotify premium charge,119.00,DEBIT",
+      "id": "tx-e49faf7b732fa7cb",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-10",
+      "merchant": "Netflix card auto-pay",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-10,Netflix card auto-pay,649.00,DEBIT",
+      "id": "tx-71cc8528f7814e03",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP SMALL CAP GROWTH",
+      "amount": 10000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP SMALL CAP GROWTH,10000.00,DEBIT",
+      "id": "tx-142a4af30ea818d3",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP NIPPON MICRO CAP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP NIPPON MICRO CAP,15000.00,DEBIT",
+      "id": "tx-0e6bf4f9e5eda231",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-03",
+      "merchant": "RENT HDFC CORP OWNER",
+      "amount": 2000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "2026-06-03,RENT HDFC CORP OWNER,2000.00,DEBIT",
+      "id": "tx-03181a10e4e8932f",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-01",
+      "merchant": "TCS salary",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-01,TCS salary,120000.00,CREDIT",
+      "id": "tx-833285dc59fb9c36",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Blinkit quick delivery groceries",
+      "amount": 1250,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "2026-06-12,Blinkit quick delivery groceries,1250.00,DEBIT",
+      "id": "tx-f10cbee970b6e91a",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Uber ride office travel",
+      "amount": 450,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "2026-06-12,Uber ride office travel,450.00,DEBIT",
+      "id": "tx-ff6dc88ca7b7b6a2",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Amazon Pay checkout (Late-Night Impulse)",
+      "amount": 4200,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-12,Amazon Pay checkout (Late-Night Impulse),4200.00,DEBIT",
+      "id": "tx-fd03488fa1d077ad",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "Swiggy breakfast combo",
+      "amount": 390,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,Swiggy breakfast combo,390.00,DEBIT",
+      "id": "tx-cd4464357b44a808",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-12",
+      "merchant": "ZOMATO FOOD MIDNIGHT ORDER (Late-Night)",
+      "amount": 890,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "2026-06-12,ZOMATO FOOD MIDNIGHT ORDER (Late-Night),890.00,DEBIT",
+      "id": "tx-d35f0894d0517460",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-11,Unused Club Gym,2500.00,DEBIT",
+      "id": "tx-ac3e345e122bf31d",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-11",
+      "merchant": "Spotify premium charge",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-11,Spotify premium charge,119.00,DEBIT",
+      "id": "tx-a892786e09b96646",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-10",
+      "merchant": "Netflix card auto-pay",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "2026-06-10,Netflix card auto-pay,649.00,DEBIT",
+      "id": "tx-6a7cb003f3b3ec0a",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP SMALL CAP GROWTH",
+      "amount": 10000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP SMALL CAP GROWTH,10000.00,DEBIT",
+      "id": "tx-44ff3502c466b69e",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-05",
+      "merchant": "SIP NIPPON MICRO CAP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "2026-06-05,SIP NIPPON MICRO CAP,15000.00,DEBIT",
+      "id": "tx-928e612ecb2b5393",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-03",
+      "merchant": "RENT HDFC CORP OWNER",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "2026-06-03,RENT HDFC CORP OWNER,32000.00,DEBIT",
+      "id": "tx-a6fdc6ab0f5f1fb0",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "date": "2026-06-01",
+      "merchant": "TCS salary",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Shopping",
+      "rawNarration": "2026-06-01,TCS salary,120000.00,CREDIT",
+      "id": "tx-6f022f90ad516523",
+      "userId": "user-e2e61d1ace4af98d"
+    },
+    {
+      "id": "t-food-0",
+      "userId": "user-default",
+      "date": "2026-06-14",
+      "merchant": "Swiggy Food",
+      "amount": 867,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-0",
+      "userId": "user-default",
+      "date": "2026-06-14",
+      "merchant": "Instamart Grocery",
+      "amount": 1200,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-1",
+      "userId": "user-default",
+      "date": "2026-06-13",
+      "merchant": "McDonalds UPI",
+      "amount": 486,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-cab-1",
+      "userId": "user-default",
+      "date": "2026-06-13",
+      "merchant": "Uber Rides",
+      "amount": 276,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-3",
+      "userId": "user-default",
+      "date": "2026-06-11",
+      "merchant": "McDonalds UPI",
+      "amount": 298,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-groc-4",
+      "userId": "user-default",
+      "date": "2026-06-10",
+      "merchant": "Instamart Grocery",
+      "amount": 1976,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-4",
+      "userId": "user-default",
+      "date": "2026-06-10",
+      "merchant": "Uber Rides",
+      "amount": 548,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-6",
+      "userId": "user-default",
+      "date": "2026-06-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-6",
+      "userId": "user-default",
+      "date": "2026-06-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-food-7",
+      "userId": "user-default",
+      "date": "2026-06-07",
+      "merchant": "Swiggy Food (Late-Night)",
+      "amount": 579,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 23:42"
+    },
+    {
+      "id": "t-cab-7",
+      "userId": "user-default",
+      "date": "2026-06-07",
+      "merchant": "Uber Rides",
+      "amount": 185,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-8",
+      "userId": "user-default",
+      "date": "2026-06-06",
+      "merchant": "McDonalds UPI",
+      "amount": 1087,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-groc-8",
+      "userId": "user-default",
+      "date": "2026-06-06",
+      "merchant": "Instamart Grocery",
+      "amount": 2087,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-shop-9",
+      "userId": "user-default",
+      "date": "2026-06-05",
+      "merchant": "Amazon India Shopping",
+      "amount": 3445,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "AMAZON PAY SPLURGE ORDER 02:30PM"
+    },
+    {
+      "id": "t-sip-9",
+      "userId": "user-default",
+      "date": "2026-06-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-9",
+      "userId": "user-default",
+      "date": "2026-06-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-sub-0-0",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-0",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-0",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-0",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-0",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-food-10",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Zomato Delivery",
+      "amount": 516,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-cab-10",
+      "userId": "user-default",
+      "date": "2026-06-04",
+      "merchant": "Uber Rides",
+      "amount": 276,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-rent-0",
+      "userId": "user-default",
+      "date": "2026-06-03",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-food-12",
+      "userId": "user-default",
+      "date": "2026-06-02",
+      "merchant": "Dominoes Pizza (Late-Night)",
+      "amount": 653,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 23:42"
+    },
+    {
+      "id": "t-groc-12",
+      "userId": "user-default",
+      "date": "2026-06-02",
+      "merchant": "Instamart Grocery",
+      "amount": 1292,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-salary-0",
+      "userId": "user-default",
+      "date": "2026-06-01",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-cab-13",
+      "userId": "user-default",
+      "date": "2026-06-01",
+      "merchant": "Uber Rides",
+      "amount": 581,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-15",
+      "userId": "user-default",
+      "date": "2026-05-30",
+      "merchant": "Zomato Delivery (Late-Night)",
+      "amount": 807,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 23:42"
+    },
+    {
+      "id": "t-groc-16",
+      "userId": "user-default",
+      "date": "2026-05-29",
+      "merchant": "Blinkit Delivery",
+      "amount": 1465,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-16",
+      "userId": "user-default",
+      "date": "2026-05-29",
+      "merchant": "Uber Rides",
+      "amount": 591,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-17",
+      "userId": "user-default",
+      "date": "2026-05-28",
+      "merchant": "Dominoes Pizza (Late-Night)",
+      "amount": 634,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 23:42"
+    },
+    {
+      "id": "t-cab-19",
+      "userId": "user-default",
+      "date": "2026-05-26",
+      "merchant": "Uber Rides",
+      "amount": 159,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-20",
+      "userId": "user-default",
+      "date": "2026-05-25",
+      "merchant": "Blinkit Delivery",
+      "amount": 1958,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-21",
+      "userId": "user-default",
+      "date": "2026-05-24",
+      "merchant": "Zomato Delivery",
+      "amount": 405,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-cab-22",
+      "userId": "user-default",
+      "date": "2026-05-23",
+      "merchant": "Uber Rides",
+      "amount": 344,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-24",
+      "userId": "user-default",
+      "date": "2026-05-21",
+      "merchant": "Starbucks Coffee",
+      "amount": 436,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-groc-24",
+      "userId": "user-default",
+      "date": "2026-05-21",
+      "merchant": "Blinkit Delivery",
+      "amount": 1220,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-25",
+      "userId": "user-default",
+      "date": "2026-05-20",
+      "merchant": "Uber Rides",
+      "amount": 375,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-28",
+      "userId": "user-default",
+      "date": "2026-05-17",
+      "merchant": "Instamart Grocery",
+      "amount": 896,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-28",
+      "userId": "user-default",
+      "date": "2026-05-17",
+      "merchant": "Uber Rides",
+      "amount": 513,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-29",
+      "userId": "user-default",
+      "date": "2026-05-16",
+      "merchant": "Dominoes Pizza",
+      "amount": 825,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-cab-31",
+      "userId": "user-default",
+      "date": "2026-05-14",
+      "merchant": "Uber Rides",
+      "amount": 400,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-32",
+      "userId": "user-default",
+      "date": "2026-05-13",
+      "merchant": "Instamart Grocery",
+      "amount": 1201,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-33",
+      "userId": "user-default",
+      "date": "2026-05-12",
+      "merchant": "Dominoes Pizza",
+      "amount": 522,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-cab-34",
+      "userId": "user-default",
+      "date": "2026-05-11",
+      "merchant": "Uber Rides",
+      "amount": 290,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-36",
+      "userId": "user-default",
+      "date": "2026-05-09",
+      "merchant": "Swiggy Food",
+      "amount": 476,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-36",
+      "userId": "user-default",
+      "date": "2026-05-09",
+      "merchant": "Blinkit Delivery",
+      "amount": 1886,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-shop-37",
+      "userId": "user-default",
+      "date": "2026-05-08",
+      "merchant": "Amazon Pay (Late-Night Impulse)",
+      "amount": 1587,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "AMAZON PAY SPLURGE ORDER 11:58PM"
+    },
+    {
+      "id": "t-cab-37",
+      "userId": "user-default",
+      "date": "2026-05-08",
+      "merchant": "Uber Rides",
+      "amount": 204,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-37",
+      "userId": "user-default",
+      "date": "2026-05-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-37",
+      "userId": "user-default",
+      "date": "2026-05-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-food-38",
+      "userId": "user-default",
+      "date": "2026-05-07",
+      "merchant": "Dominoes Pizza (Late-Night)",
+      "amount": 588,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 23:42"
+    },
+    {
+      "id": "t-sub-0-1",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-1",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-1",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-1",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-1",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-groc-40",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Blinkit Delivery",
+      "amount": 680,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-40",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Uber Rides",
+      "amount": 169,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-sip-40",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-40",
+      "userId": "user-default",
+      "date": "2026-05-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-rent-1",
+      "userId": "user-default",
+      "date": "2026-05-04",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-food-41",
+      "userId": "user-default",
+      "date": "2026-05-04",
+      "merchant": "Zomato Delivery (Late-Night)",
+      "amount": 805,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 23:42"
+    },
+    {
+      "id": "t-salary-1",
+      "userId": "user-default",
+      "date": "2026-05-02",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-food-43",
+      "userId": "user-default",
+      "date": "2026-05-02",
+      "merchant": "Zomato Delivery",
+      "amount": 488,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-cab-43",
+      "userId": "user-default",
+      "date": "2026-05-02",
+      "merchant": "Uber Rides",
+      "amount": 177,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-44",
+      "userId": "user-default",
+      "date": "2026-05-01",
+      "merchant": "Blinkit Delivery",
+      "amount": 1651,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-45",
+      "userId": "user-default",
+      "date": "2026-04-30",
+      "merchant": "Swiggy Food",
+      "amount": 367,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-food-46",
+      "userId": "user-default",
+      "date": "2026-04-29",
+      "merchant": "McDonalds UPI",
+      "amount": 608,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-cab-46",
+      "userId": "user-default",
+      "date": "2026-04-29",
+      "merchant": "Uber Rides",
+      "amount": 489,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-48",
+      "userId": "user-default",
+      "date": "2026-04-27",
+      "merchant": "Instamart Grocery",
+      "amount": 1463,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-49",
+      "userId": "user-default",
+      "date": "2026-04-26",
+      "merchant": "Uber Rides",
+      "amount": 175,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-50",
+      "userId": "user-default",
+      "date": "2026-04-25",
+      "merchant": "Swiggy Food",
+      "amount": 408,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-52",
+      "userId": "user-default",
+      "date": "2026-04-23",
+      "merchant": "Instamart Grocery",
+      "amount": 1806,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-52",
+      "userId": "user-default",
+      "date": "2026-04-23",
+      "merchant": "Uber Rides",
+      "amount": 380,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-cab-55",
+      "userId": "user-default",
+      "date": "2026-04-20",
+      "merchant": "Uber Rides",
+      "amount": 538,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-56",
+      "userId": "user-default",
+      "date": "2026-04-19",
+      "merchant": "Instamart Grocery",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-57",
+      "userId": "user-default",
+      "date": "2026-04-18",
+      "merchant": "Swiggy Food (Late-Night)",
+      "amount": 680,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 23:42"
+    },
+    {
+      "id": "t-cab-58",
+      "userId": "user-default",
+      "date": "2026-04-17",
+      "merchant": "Uber Rides",
+      "amount": 421,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-60",
+      "userId": "user-default",
+      "date": "2026-04-15",
+      "merchant": "Zomato Delivery (Late-Night)",
+      "amount": 639,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 23:42"
+    },
+    {
+      "id": "t-groc-60",
+      "userId": "user-default",
+      "date": "2026-04-15",
+      "merchant": "Blinkit Delivery",
+      "amount": 2040,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-61",
+      "userId": "user-default",
+      "date": "2026-04-14",
+      "merchant": "Swiggy Food",
+      "amount": 630,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-cab-61",
+      "userId": "user-default",
+      "date": "2026-04-14",
+      "merchant": "Uber Rides",
+      "amount": 210,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-63",
+      "userId": "user-default",
+      "date": "2026-04-12",
+      "merchant": "McDonalds UPI (Late-Night)",
+      "amount": 1057,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 23:42"
+    },
+    {
+      "id": "t-food-64",
+      "userId": "user-default",
+      "date": "2026-04-11",
+      "merchant": "Dominoes Pizza",
+      "amount": 859,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-groc-64",
+      "userId": "user-default",
+      "date": "2026-04-11",
+      "merchant": "Instamart Grocery",
+      "amount": 695,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-64",
+      "userId": "user-default",
+      "date": "2026-04-11",
+      "merchant": "Uber Rides",
+      "amount": 328,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-65",
+      "userId": "user-default",
+      "date": "2026-04-10",
+      "merchant": "Starbucks Coffee",
+      "amount": 517,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-food-67",
+      "userId": "user-default",
+      "date": "2026-04-08",
+      "merchant": "McDonalds UPI (Late-Night)",
+      "amount": 774,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 23:42"
+    },
+    {
+      "id": "t-cab-67",
+      "userId": "user-default",
+      "date": "2026-04-08",
+      "merchant": "Uber Rides",
+      "amount": 406,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-67",
+      "userId": "user-default",
+      "date": "2026-04-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-67",
+      "userId": "user-default",
+      "date": "2026-04-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-groc-68",
+      "userId": "user-default",
+      "date": "2026-04-07",
+      "merchant": "Instamart Grocery",
+      "amount": 2003,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-69",
+      "userId": "user-default",
+      "date": "2026-04-06",
+      "merchant": "Starbucks Coffee",
+      "amount": 836,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-sub-0-2",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-2",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-2",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-2",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-2",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-food-70",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "McDonalds UPI",
+      "amount": 943,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-cab-70",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Uber Rides",
+      "amount": 289,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-sip-70",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-70",
+      "userId": "user-default",
+      "date": "2026-04-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-rent-2",
+      "userId": "user-default",
+      "date": "2026-04-04",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-food-71",
+      "userId": "user-default",
+      "date": "2026-04-04",
+      "merchant": "Dominoes Pizza (Late-Night)",
+      "amount": 733,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 23:42"
+    },
+    {
+      "id": "t-groc-72",
+      "userId": "user-default",
+      "date": "2026-04-03",
+      "merchant": "Blinkit Delivery",
+      "amount": 649,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-shop-72",
+      "userId": "user-default",
+      "date": "2026-04-03",
+      "merchant": "Amazon India Shopping",
+      "amount": 3377,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "AMAZON PAY SPLURGE ORDER 02:30PM"
+    },
+    {
+      "id": "t-salary-2",
+      "userId": "user-default",
+      "date": "2026-04-02",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-cab-73",
+      "userId": "user-default",
+      "date": "2026-04-02",
+      "merchant": "Uber Rides",
+      "amount": 251,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-74",
+      "userId": "user-default",
+      "date": "2026-04-01",
+      "merchant": "McDonalds UPI",
+      "amount": 803,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-groc-76",
+      "userId": "user-default",
+      "date": "2026-03-30",
+      "merchant": "Instamart Grocery",
+      "amount": 2019,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-76",
+      "userId": "user-default",
+      "date": "2026-03-30",
+      "merchant": "Uber Rides",
+      "amount": 215,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-77",
+      "userId": "user-default",
+      "date": "2026-03-29",
+      "merchant": "Starbucks Coffee",
+      "amount": 568,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-food-78",
+      "userId": "user-default",
+      "date": "2026-03-28",
+      "merchant": "Dominoes Pizza",
+      "amount": 564,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-cab-79",
+      "userId": "user-default",
+      "date": "2026-03-27",
+      "merchant": "Uber Rides",
+      "amount": 575,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-80",
+      "userId": "user-default",
+      "date": "2026-03-26",
+      "merchant": "Instamart Grocery",
+      "amount": 724,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-82",
+      "userId": "user-default",
+      "date": "2026-03-24",
+      "merchant": "Dominoes Pizza",
+      "amount": 604,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-cab-82",
+      "userId": "user-default",
+      "date": "2026-03-24",
+      "merchant": "Uber Rides",
+      "amount": 510,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-84",
+      "userId": "user-default",
+      "date": "2026-03-22",
+      "merchant": "Blinkit Delivery",
+      "amount": 867,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-85",
+      "userId": "user-default",
+      "date": "2026-03-21",
+      "merchant": "Starbucks Coffee (Late-Night)",
+      "amount": 556,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 23:42"
+    },
+    {
+      "id": "t-cab-85",
+      "userId": "user-default",
+      "date": "2026-03-21",
+      "merchant": "Uber Rides",
+      "amount": 448,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-88",
+      "userId": "user-default",
+      "date": "2026-03-18",
+      "merchant": "Instamart Grocery",
+      "amount": 1738,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-88",
+      "userId": "user-default",
+      "date": "2026-03-18",
+      "merchant": "Uber Rides",
+      "amount": 272,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-89",
+      "userId": "user-default",
+      "date": "2026-03-17",
+      "merchant": "Swiggy Food",
+      "amount": 573,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-food-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-14",
+      "merchant": "Starbucks Coffee",
+      "amount": 426,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-groc-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-14",
+      "merchant": "Blinkit Delivery",
+      "amount": 2088,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-13",
+      "merchant": "McDonalds UPI",
+      "amount": 372,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-cab-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-13",
+      "merchant": "Uber Rides",
+      "amount": 324,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-12",
+      "merchant": "Zomato Delivery (Late-Night)",
+      "amount": 583,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 23:42"
+    },
+    {
+      "id": "t-food-4",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-10",
+      "merchant": "McDonalds UPI (Late-Night)",
+      "amount": 599,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 23:42"
+    },
+    {
+      "id": "t-groc-4",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-10",
+      "merchant": "Instamart Grocery",
+      "amount": 1437,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-4",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-10",
+      "merchant": "Uber Rides",
+      "amount": 564,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-6",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-6",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-food-7",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-07",
+      "merchant": "Swiggy Food",
+      "amount": 795,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-cab-7",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-07",
+      "merchant": "Uber Rides",
+      "amount": 486,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-8",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-06",
+      "merchant": "McDonalds UPI",
+      "amount": 825,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-groc-8",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-06",
+      "merchant": "Blinkit Delivery",
+      "amount": 836,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-9",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-05",
+      "merchant": "Zomato Delivery",
+      "amount": 368,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-shop-9",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-05",
+      "merchant": "Amazon India Shopping",
+      "amount": 2895,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "AMAZON PAY SPLURGE ORDER 02:30PM"
+    },
+    {
+      "id": "t-sip-9",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-9",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-sub-0-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-food-10",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Dominoes Pizza (Late-Night)",
+      "amount": 688,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 23:42"
+    },
+    {
+      "id": "t-cab-10",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-04",
+      "merchant": "Uber Rides",
+      "amount": 559,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-rent-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-03",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-groc-12",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-02",
+      "merchant": "Blinkit Delivery",
+      "amount": 1011,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-salary-0",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-01",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-cab-13",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-06-01",
+      "merchant": "Uber Rides",
+      "amount": 576,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-16",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-29",
+      "merchant": "Instamart Grocery",
+      "amount": 1455,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-16",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-29",
+      "merchant": "Uber Rides",
+      "amount": 430,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-18",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-27",
+      "merchant": "Dominoes Pizza",
+      "amount": 457,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-cab-19",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-26",
+      "merchant": "Uber Rides",
+      "amount": 505,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-20",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-25",
+      "merchant": "Dominoes Pizza",
+      "amount": 634,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT DOMINOES PIZZA AT 13:15"
+    },
+    {
+      "id": "t-groc-20",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-25",
+      "merchant": "Blinkit Delivery",
+      "amount": 1597,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-21",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-24",
+      "merchant": "Zomato Delivery",
+      "amount": 561,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-cab-22",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-23",
+      "merchant": "Uber Rides",
+      "amount": 546,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-24",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-21",
+      "merchant": "Swiggy Food",
+      "amount": 365,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-24",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-21",
+      "merchant": "Blinkit Delivery",
+      "amount": 1376,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-25",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-20",
+      "merchant": "Uber Rides",
+      "amount": 201,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-28",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-17",
+      "merchant": "Blinkit Delivery",
+      "amount": 835,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-28",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-17",
+      "merchant": "Uber Rides",
+      "amount": 572,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-cab-31",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-14",
+      "merchant": "Uber Rides",
+      "amount": 210,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-32",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-13",
+      "merchant": "Swiggy Food",
+      "amount": 612,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-32",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-13",
+      "merchant": "Blinkit Delivery",
+      "amount": 883,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-34",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-11",
+      "merchant": "Uber Rides",
+      "amount": 237,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-35",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-10",
+      "merchant": "Swiggy Food (Late-Night)",
+      "amount": 756,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 23:42"
+    },
+    {
+      "id": "t-food-36",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-09",
+      "merchant": "Starbucks Coffee (Late-Night)",
+      "amount": 855,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 23:42"
+    },
+    {
+      "id": "t-groc-36",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-09",
+      "merchant": "Blinkit Delivery",
+      "amount": 1418,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-37",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-08",
+      "merchant": "Uber Rides",
+      "amount": 558,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-37",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-37",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-food-38",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-07",
+      "merchant": "McDonalds UPI",
+      "amount": 379,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-sub-0-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-groc-40",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Instamart Grocery",
+      "amount": 825,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-40",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Uber Rides",
+      "amount": 495,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-sip-40",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-40",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-rent-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-04",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-salary-1",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-02",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-food-43",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-02",
+      "merchant": "Zomato Delivery",
+      "amount": 624,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-cab-43",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-02",
+      "merchant": "Uber Rides",
+      "amount": 195,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-44",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-05-01",
+      "merchant": "Instamart Grocery",
+      "amount": 1696,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-45",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-30",
+      "merchant": "Zomato Delivery",
+      "amount": 340,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-food-46",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-29",
+      "merchant": "McDonalds UPI (Late-Night)",
+      "amount": 507,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 23:42"
+    },
+    {
+      "id": "t-cab-46",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-29",
+      "merchant": "Uber Rides",
+      "amount": 447,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-48",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-27",
+      "merchant": "Blinkit Delivery",
+      "amount": 1695,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-food-49",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-26",
+      "merchant": "Swiggy Food (Late-Night)",
+      "amount": 693,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 23:42"
+    },
+    {
+      "id": "t-cab-49",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-26",
+      "merchant": "Uber Rides",
+      "amount": 550,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-50",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-25",
+      "merchant": "Swiggy Food (Late-Night)",
+      "amount": 810,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 23:42"
+    },
+    {
+      "id": "t-groc-52",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-23",
+      "merchant": "Blinkit Delivery",
+      "amount": 1165,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-52",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-23",
+      "merchant": "Uber Rides",
+      "amount": 342,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-cab-55",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-20",
+      "merchant": "Uber Rides",
+      "amount": 477,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-56",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-19",
+      "merchant": "Instamart Grocery",
+      "amount": 925,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-58",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-17",
+      "merchant": "Uber Rides",
+      "amount": 300,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-60",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-15",
+      "merchant": "Blinkit Delivery",
+      "amount": 875,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-61",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-14",
+      "merchant": "Uber Rides",
+      "amount": 535,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-63",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-12",
+      "merchant": "Zomato Delivery",
+      "amount": 732,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 13:15"
+    },
+    {
+      "id": "t-groc-64",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-11",
+      "merchant": "Instamart Grocery",
+      "amount": 666,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-64",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-11",
+      "merchant": "Uber Rides",
+      "amount": 433,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-cab-67",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-08",
+      "merchant": "Uber Rides",
+      "amount": 411,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-elec-67",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-08",
+      "merchant": "Electricity Board State",
+      "amount": 3200,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "BILLPAY POWER STATE TRANS"
+    },
+    {
+      "id": "t-net-67",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-08",
+      "merchant": "Jio Fibernet Broadband",
+      "amount": 1180,
+      "type": "debit",
+      "category": "Utilities",
+      "rawNarration": "UPI AUTOJIO FIBER BROADBAND"
+    },
+    {
+      "id": "t-food-68",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-07",
+      "merchant": "Zomato Delivery (Late-Night)",
+      "amount": 730,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT ZOMATO DELIVERY AT 23:42"
+    },
+    {
+      "id": "t-groc-68",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-07",
+      "merchant": "Blinkit Delivery",
+      "amount": 1216,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-sub-0-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Netflix India",
+      "amount": 649,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "RECURRING CARDS DEBIT NETFLIX"
+    },
+    {
+      "id": "t-sub-1-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Spotify Premium",
+      "amount": 119,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "DEBIT CARD SPOTIFY SWEDEN"
+    },
+    {
+      "id": "t-sub-2-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "YouTube Premium",
+      "amount": 129,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "GOOGLE TRANSACTION YOUTUBE"
+    },
+    {
+      "id": "t-sub-3-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Amazon Prime",
+      "amount": 299,
+      "type": "debit",
+      "category": "Entertainment",
+      "rawNarration": "AMAZON PRIME MEMBER UPI"
+    },
+    {
+      "id": "t-sub-4-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Unused Club Gym",
+      "amount": 2500,
+      "type": "debit",
+      "category": "Subscriptions",
+      "rawNarration": "UPI MANDATE CLUB GYM GOLDEN"
+    },
+    {
+      "id": "t-food-70",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "McDonalds UPI",
+      "amount": 590,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT MCDONALDS UPI AT 13:15"
+    },
+    {
+      "id": "t-cab-70",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Uber Rides",
+      "amount": 577,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-sip-70",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Nippon India MF SIP",
+      "amount": 15000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "AUTO SIP NIPPON SMALL CAP"
+    },
+    {
+      "id": "t-stocks-70",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-05",
+      "merchant": "Zerodha Funds Transfer",
+      "amount": 8000,
+      "type": "debit",
+      "category": "Investments",
+      "rawNarration": "UPI DEBIT ZERODHA BROKERAGE"
+    },
+    {
+      "id": "t-rent-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-04",
+      "merchant": "House Rent HDFC",
+      "amount": 32000,
+      "type": "debit",
+      "category": "Rent",
+      "rawNarration": "RENT DEBIT UPI TO LANDLORD"
+    },
+    {
+      "id": "t-groc-72",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-03",
+      "merchant": "Instamart Grocery",
+      "amount": 1608,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-shop-72",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-03",
+      "merchant": "Amazon Pay (Late-Night Impulse)",
+      "amount": 3445,
+      "type": "debit",
+      "category": "Shopping",
+      "rawNarration": "AMAZON PAY SPLURGE ORDER 11:58PM"
+    },
+    {
+      "id": "t-salary-2",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-02",
+      "merchant": "TCS Salary Credit",
+      "amount": 120000,
+      "type": "credit",
+      "category": "Investments",
+      "rawNarration": "NEFT DEPOSIT FROM TCS CORP"
+    },
+    {
+      "id": "t-cab-73",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-04-02",
+      "merchant": "Uber Rides",
+      "amount": 506,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-76",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-30",
+      "merchant": "Blinkit Delivery",
+      "amount": 742,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Blinkit Delivery"
+    },
+    {
+      "id": "t-cab-76",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-30",
+      "merchant": "Uber Rides",
+      "amount": 497,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-77",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-29",
+      "merchant": "Starbucks Coffee",
+      "amount": 637,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-cab-79",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-27",
+      "merchant": "Uber Rides",
+      "amount": 182,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-80",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-26",
+      "merchant": "Instamart Grocery",
+      "amount": 1540,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-82",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-24",
+      "merchant": "Uber Rides",
+      "amount": 490,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-84",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-22",
+      "merchant": "Swiggy Food",
+      "amount": 540,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT SWIGGY FOOD AT 13:15"
+    },
+    {
+      "id": "t-groc-84",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-22",
+      "merchant": "Instamart Grocery",
+      "amount": 1722,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-food-85",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-21",
+      "merchant": "Starbucks Coffee",
+      "amount": 860,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 13:15"
+    },
+    {
+      "id": "t-cab-85",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-21",
+      "merchant": "Uber Rides",
+      "amount": 282,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-groc-88",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-18",
+      "merchant": "Instamart Grocery",
+      "amount": 1064,
+      "type": "debit",
+      "category": "Groceries",
+      "rawNarration": "IMMEDIATE MART ORDER ONLINE Instamart Grocery"
+    },
+    {
+      "id": "t-cab-88",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-18",
+      "merchant": "Uber Rides",
+      "amount": 596,
+      "type": "debit",
+      "category": "Travel & Cab",
+      "rawNarration": "CAB SERVICE DEBIT WIRE UBER"
+    },
+    {
+      "id": "t-food-89",
+      "userId": "user-e2e61d1ace4af98d",
+      "date": "2026-03-17",
+      "merchant": "Starbucks Coffee (Late-Night)",
+      "amount": 589,
+      "type": "debit",
+      "category": "Food Delivery",
+      "rawNarration": "UPI DEBIT STARBUCKS COFFEE AT 23:42"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Food Delivery",
+      "color": "#f97316",
+      "matchKeywords": [
+        "zomato",
+        "swiggy",
+        "ubereats",
+        "delivery",
+        "grubhub",
+        "doordash",
+        "food",
+        "restaurant"
+      ],
+      "monthlyBudget": 10000
+    },
+    {
+      "id": "2",
+      "name": "Groceries",
+      "color": "#22c55e",
+      "matchKeywords": [
+        "supermarket",
+        "mart",
+        "grocer",
+        "walmart",
+        "costco",
+        "blinkit",
+        "instamart",
+        "zepto"
+      ],
+      "monthlyBudget": 15000
+    },
+    {
+      "id": "3",
+      "name": "Shopping",
+      "color": "#3b82f6",
+      "matchKeywords": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "shopping",
+        "apparel",
+        "retail",
+        "zara",
+        "h&m"
+      ],
+      "monthlyBudget": 12000
+    },
+    {
+      "id": "4",
+      "name": "Travel & Cab",
+      "color": "#a855f7",
+      "matchKeywords": [
+        "uber",
+        "ola",
+        "rapido",
+        "taxi",
+        "cab",
+        "flight",
+        "airline",
+        "irctc",
+        "train"
+      ],
+      "monthlyBudget": 8000
+    },
+    {
+      "id": "5",
+      "name": "Rent",
+      "color": "#6366f1",
+      "matchKeywords": [
+        "rent",
+        "owner",
+        "landlord",
+        "housing",
+        "society"
+      ],
+      "monthlyBudget": 35000
+    },
+    {
+      "id": "6",
+      "name": "Utilities",
+      "color": "#06b6d4",
+      "matchKeywords": [
+        "electricity",
+        "water",
+        "internet",
+        "wi-fi",
+        "broadband",
+        "recharge",
+        "power",
+        "telecom"
+      ],
+      "monthlyBudget": 5000
+    },
+    {
+      "id": "7",
+      "name": "Entertainment",
+      "color": "#ec4899",
+      "matchKeywords": [
+        "netflix",
+        "prime",
+        "spotify",
+        "movie",
+        "cinema",
+        "theatre",
+        "club",
+        "bar",
+        "pub"
+      ],
+      "monthlyBudget": 6000
+    },
+    {
+      "id": "8",
+      "name": "Healthcare",
+      "color": "#ef4444",
+      "matchKeywords": [
+        "pharmacy",
+        "hospital",
+        "doctor",
+        "clinic",
+        "dentist",
+        "medical"
+      ],
+      "monthlyBudget": 4000
+    },
+    {
+      "id": "9",
+      "name": "Investments",
+      "color": "#10b981",
+      "matchKeywords": [
+        "mutual fund",
+        "sip",
+        "stock",
+        "zerodha",
+        "groww",
+        "crypto",
+        "shares",
+        "pf"
+      ],
+      "monthlyBudget": 20000
+    },
+    {
+      "id": "10",
+      "name": "Subscriptions",
+      "color": "#f59e0b",
+      "matchKeywords": [
+        "youtube premium",
+        "icloud",
+        "canva",
+        "chatgpt",
+        "github gpt",
+        "adobe",
+        "sass",
+        "zoom"
+      ],
+      "monthlyBudget": 3000
+    },
+    {
+      "id": "11",
+      "name": "Education",
+      "color": "#84cc16",
+      "matchKeywords": [
+        "course",
+        "udemy",
+        "coursera",
+        "book",
+        "tuition",
+        "school",
+        "college",
+        "seminar"
+      ],
+      "monthlyBudget": 5000
+    },
+    {
+      "id": "12",
+      "name": "Fuel",
+      "color": "#eab308",
+      "matchKeywords": [
+        "petrol",
+        "diesel",
+        "fuel",
+        "shell",
+        "hpc",
+        "bp",
+        "cng"
+      ],
+      "monthlyBudget": 6000
+    }
+  ],
+  "merchantMappings": [
+    {
+      "merchant": "Swiggy",
+      "category": "Food Delivery"
+    },
+    {
+      "merchant": "Zomato",
+      "category": "Food Delivery"
+    },
+    {
+      "merchant": "Amazon",
+      "category": "Shopping"
+    },
+    {
+      "merchant": "Uber",
+      "category": "Travel & Cab"
+    },
+    {
+      "merchant": "Netflix",
+      "category": "Entertainment"
+    },
+    {
+      "merchant": "Spotify",
+      "category": "Entertainment"
+    },
+    {
+      "merchant": "Blinkit",
+      "category": "Groceries"
+    },
+    {
+      "merchant": "Zepto",
+      "category": "Groceries"
+    },
+    {
+      "merchant": "Shell Petrol",
+      "category": "Fuel"
+    }
+  ],
+  "aiPromptTemplate": "You are an elite, wise personal financial coach and spending psychologist.\nAnalyze the user's spending data, money leaks, health score, and anomalies.\nProvide deep, actionable, psychological insights into why they spend, where they can optimize, and how to reach their target.\nDo not output generic budgeting rules (like e.g. \"make a list\"). Instead, give high-context, direct, sometimes humorous, but always deeply supportive analysis.\nKeep recommendations realistic, concrete, and split into clear action items. Include exact potential savings calculated.",
+  "streaks": {
+    "user-default": [
+      {
+        "id": "s-savings",
+        "name": "Savings Discipline Streak",
+        "icon": "piggy-bank",
+        "currentStreak": 3,
+        "bestStreak": 5,
+        "category": "savings",
+        "description": "Keep your net savings rate above 20% of income",
+        "status": "active"
+      },
+      {
+        "id": "s-leak",
+        "name": "Food Leak Buster",
+        "icon": "shield-alert",
+        "currentStreak": 12,
+        "bestStreak": 15,
+        "category": "spending",
+        "description": "Avoid double-ordering food delivery on the same day",
+        "status": "active"
+      },
+      {
+        "id": "s-invest",
+        "name": "Consistency Investor",
+        "icon": "trending-up",
+        "currentStreak": 4,
+        "bestStreak": 4,
+        "category": "investment",
+        "description": "Ensure Mutual Funds/SIP credits execute every month",
+        "status": "active"
+      },
+      {
+        "id": "s-budget",
+        "name": "Budget Master",
+        "icon": "calendar-days",
+        "currentStreak": 1,
+        "bestStreak": 2,
+        "category": "budget",
+        "description": "Stay under custom budget ceilings for Shopping and Delivery",
+        "status": "active"
+      }
+    ],
+    "user-e2e61d1ace4af98d": [
+      {
+        "id": "s-savings",
+        "name": "Savings Discipline Streak",
+        "icon": "piggy-bank",
+        "currentStreak": 3,
+        "bestStreak": 5,
+        "category": "savings",
+        "description": "Keep your net savings rate above 20% of income",
+        "status": "active"
+      },
+      {
+        "id": "s-leak",
+        "name": "Food Leak Buster",
+        "icon": "shield-alert",
+        "currentStreak": 12,
+        "bestStreak": 15,
+        "category": "spending",
+        "description": "Avoid double-ordering food delivery on the same day",
+        "status": "active"
+      },
+      {
+        "id": "s-invest",
+        "name": "Consistency Investor",
+        "icon": "trending-up",
+        "currentStreak": 4,
+        "bestStreak": 4,
+        "category": "investment",
+        "description": "Ensure Mutual Funds/SIP credits execute every month",
+        "status": "active"
+      },
+      {
+        "id": "s-budget",
+        "name": "Budget Master",
+        "icon": "calendar-days",
+        "currentStreak": 1,
+        "bestStreak": 2,
+        "category": "budget",
+        "description": "Stay under custom budget ceilings for Shopping and Delivery",
+        "status": "active"
+      }
+    ]
+  }
+}

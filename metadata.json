@@ -1,0 +1,6 @@
+{
+  "name": "Where Did My Money Go?",
+  "description": "An AI-powered spending intelligence platform to detect money leaks, calculate financial health scores, predict future balances, and provide expert financial recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
